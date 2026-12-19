@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMG ID Card Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>AMG ID CARD GENERATOR</h1>
+  <p>Create your professional identity card</p>
+</header>
+
+<main>
+  <section class="form">
+    <h2>Enter Details</h2>
+
+    <input id="name" placeholder="Full Name">
+    <input id="id" placeholder="ID Number">
+    <input id="department" placeholder="Department">
+    <input id="role" placeholder="Designation">
+    <input id="phone" placeholder="Phone Number">
+    <input id="email" placeholder="Email Address">
+
+    <label>Upload Photo</label>
+    <input type="file" id="photo" accept="image/*">
+
+    <button onclick="generateCard()">Generate Card</button>
+    <button onclick="downloadCard()">Download PNG</button>
+    <button onclick="window.print()">Print Card</button>
+  </section>
+
+  <section class="preview">
+    <h2>Live Preview</h2>
+
+    <div class="id-card" id="card">
+      <div class="card-header">
+        <h2>AMG TECHNOLOGY</h2>
+        <small>IDENTITY CARD</small>
+      </div>
+
+      <img id="previewPhoto"
+        src="https://placehold.co/100x100?text=PHOTO"
+        alt="Profile photo">
+
+      <h2 id="previewName">YOUR NAME</h2>
+      <p id="previewRole">Your Designation</p>
+
+      <div class="details">
+        <p><b>ID:</b> <span id="previewId">AMG001</span></p>
+        <p><b>Department:</b>
+          <span id="previewDepartment">Computer Science</span>
+        </p>
+        <p><b>Phone:</b> <span id="previewPhone">0000000000</span></p>
+        <p><b>Email:</b> <span id="previewEmail">example@email.com</span></p>
+      </div>
+
+      <div class="card-footer">
+        <span>AUTHORIZED IDENTITY</span>
+        <span>AMG</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
